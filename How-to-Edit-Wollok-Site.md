@@ -4,10 +4,9 @@ If you want to collaborate with Wollok Site, you must install Jekyll (Ruby based
 If you are in Linux, this is a good tutorial: http://tecadmin.net/install-ruby-on-rails-on-ubuntu/
 
 # Checkout Site branch
-There is a special branch (that we should **never ever** merge into dev or master) called gh-pages-with-hyde
 
 ```
-# git checkout gh-pages-with-hyde
+# git checkout gh-pages
 ```
 
 Pull new changes
