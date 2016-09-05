@@ -6,7 +6,7 @@ If you are in Linux, this is a good tutorial: http://tecadmin.net/install-ruby-o
 # Checkout Site branch
 
 ```
-# git checkout gh-pages
+# git checkout master
 ```
 
 Pull new changes
@@ -80,7 +80,7 @@ Try deleting Gemfile.lock and jekyll server afterwards.
 * Changes in _config.yml have no effect, you have to stop & start Jekyll server
 
 # Publishing site
-If you push to branch gh-pages-with-hyde the site will be automatically published in netlify.
+If you push to branch master the site will be automatically published in netlify.
 
 Although we don't need to do anything, here's [the tutorial that shows how to accomplish this task](https://www.netlify.com/blog/2015/10/28/a-step-by-step-guide-jekyll-30-on-netlify) just in case we forget.
 
