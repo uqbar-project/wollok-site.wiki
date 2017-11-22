@@ -8,6 +8,8 @@ While setting ruby default version to 2.4.1, if you get "RVM is not a function" 
 # Checkout Site branch
 
 ```bash
+$ mkdir your_folder
+$ git clone https://github.com/uqbar-project/wollok-site
 $ git checkout master
 ```
 
@@ -16,6 +18,7 @@ Pull new changes
 # Install Jekyll
 
 ```bash
+$ cd wollok-site
 $ gem install jekyll
 ```
 
@@ -29,7 +32,7 @@ $ bundle install
 # Run Jekyll
 
 ```
-jekyll server --incremental
+$ jekyll server --incremental
 ```
 
 incremental is important to reload changes in an active server :smile: 
