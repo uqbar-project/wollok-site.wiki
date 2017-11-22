@@ -3,6 +3,8 @@ If you want to collaborate with Wollok Site, you must install Jekyll (Ruby based
 # Install Ruby & RVM
 If you are in Linux, this is a good tutorial: http://tecadmin.net/install-ruby-on-rails-on-ubuntu/
 
+While setting ruby default version to 2.4.1, if you get "RVM is not a function" error, then [here](https://rvm.io/integration/gnome-terminal) is the way you can solve it.
+
 # Checkout Site branch
 
 ```
