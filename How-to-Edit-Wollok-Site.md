@@ -7,23 +7,23 @@ While setting ruby default version to 2.4.1, if you get "RVM is not a function" 
 
 # Checkout Site branch
 
-```
-# git checkout master
+```bash
+$ git checkout master
 ```
 
 Pull new changes
 
 # Install Jekyll
 
-```
-gem install jekyll
+```bash
+$ gem install jekyll
 ```
 
 # Install and build dependencies
 
-```
-# gem install bundler
-# bundle install
+```bash
+$ gem install bundler
+$ bundle install
 ```
 
 # Run Jekyll
