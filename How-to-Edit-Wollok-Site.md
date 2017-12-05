@@ -1,7 +1,7 @@
 If you want to collaborate with Wollok Site, you must install Jekyll (Ruby based) on your system. Follow this steps.
 
 # Install Ruby & RVM
-- If you are in Linux, this is a good tutorial: http://tecadmin.net/install-ruby-on-rails-on-ubuntu/
+- If you are in Linux, [this is a good tutorial](http://tecadmin.net/install-ruby-on-rails-on-ubuntu/)
 - If you are in Windows, try [Ruby installer](https://rubyinstaller.org/)
 - [General instructions in Spanish](https://www.ruby-lang.org/es/documentation/installation/)
 
@@ -33,7 +33,7 @@ $ bundle install
 
 # Gemfile.lock
 
-Gemfile.lock is a generated file with bundle dependencies. Please don't delete it because right now there is a problem while deploying gh-pages branch into netlify (maybe we can move deploy to circle-ci)
+Gemfile.lock is a generated file with bundle dependencies. Please don't delete it because right now there is a problem while deploying gh-pages branch into netlify: dependencies need CMake compiler to be present and netlify doesn't neither support sudo commands nor any other installation. Maybe we can move deploy to circle-ci.
 
 # Run Jekyll
 
