@@ -60,6 +60,9 @@ Configuration file: /home/fernando/workspaces/wollok-dev/wollok/_config.yml
   Server running... press ctrl-c to stop.
 ```
 
+# Edit pages
+Pages can be written with any editor tool, such as Sublime Text or [Visual Studio Code](https://code.visualstudio.com/). Pages use [Material Design for Bootstrap Framework](http://mdbootstrap.com/) 
+
 # [Troubleshooting](Troubleshooting)
 
 # Working with the site
