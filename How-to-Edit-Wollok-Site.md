@@ -1,7 +1,9 @@
 If you want to collaborate with Wollok Site, you must install Jekyll (Ruby based) on your system. Follow this steps.
 
 # Install Ruby & RVM
-If you are in Linux, this is a good tutorial: http://tecadmin.net/install-ruby-on-rails-on-ubuntu/
+- If you are in Linux, this is a good tutorial: http://tecadmin.net/install-ruby-on-rails-on-ubuntu/
+- If you are in Windows, try [Ruby installer](https://rubyinstaller.org/)
+- [General instructions in Spanish](https://www.ruby-lang.org/es/documentation/installation/)
 
 While setting ruby default version to 2.4.1, if you get "RVM is not a function" error, then [here](https://rvm.io/integration/gnome-terminal) is the way you can solve it.
 
@@ -28,6 +30,10 @@ $ gem install jekyll
 $ gem install bundler
 $ bundle install
 ```
+
+# Gemfile.lock
+
+Gemfile.lock is a generated file with bundle dependencies. Please don't delete it because right now there is a problem while deploying gh-pages branch into netlify (maybe we can move deploy to circle-ci)
 
 # Run Jekyll
 
@@ -67,12 +73,9 @@ If you push to branch master the site will be automatically published in netlify
 Although we don't need to do anything, here's [the tutorial that shows how to accomplish this task](https://www.netlify.com/blog/2015/10/28/a-step-by-step-guide-jekyll-30-on-netlify) just in case we forget.
 
 # Picture effects
-Images are cropped using [this online application](https://pixlr.com/express/)
-Effects are
-* Effect | Unicolor | Amy
-* Adjustment - Color 
- * Hue -16
- * Saturation 30
- * Brightness 0
-* You can also make adjustments Blur or Sharpen
+Some tools you can use:
+
+- https://pixlr.com/express/ : Picture manipulation
+- http://gifmaker.org/ : Gif manipulation
+- In Linux: Pinta, Gimp for picture manipulation, [Silentcast](https://launchpad.net/~sethj/+archive/ubuntu/silentcast) or [Peek](https://ubunlog.com/peek-gif-animados-ubuntu/) for screencasts
 
