@@ -5,7 +5,7 @@ If you want to collaborate with Wollok Site, you must install Jekyll (Ruby based
 - If you are in Windows, try [Ruby installer](https://rubyinstaller.org/)
 - [General instructions in Spanish](https://www.ruby-lang.org/es/documentation/installation/)
 
-While setting ruby default version to 2.4.1, if you get "RVM is not a function" error, then [here](https://rvm.io/integration/gnome-terminal) is the way you can solve it.
+While setting ruby default version to 2.4.3, if you get "RVM is not a function" error, then [here](https://rvm.io/integration/gnome-terminal) is the way you can solve it.
 
 # Checkout Site branch
 
